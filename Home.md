@@ -4,4 +4,6 @@ Welcome to the DWA wiki!
 
 # 必要なモジュール
 * list
-* controller
+* dwa
+* math_util
+* vector2
